@@ -1,8 +1,7 @@
 ---
-name: optimize-images
+name: optimize-images-skill
 description: Compress and resize JPG/PNG images in bulk using ImgZ. Use when you need to reduce image file sizes, optimize images for web, or resize large images in a directory.
-argument-hint: [input_dir] [--output-dir DIR] [--jpg-quality 1-100] [--max-dimension PIXELS]
-allowed-tools: Bash(imgz *) Bash(pip3 *) Bash(which *)
+argument-hint: "[input_dir] [--output-dir DIR] [--jpg-quality 1-100] [--max-dimension PIXELS]"
 ---
 
 Optimize (compress and/or resize) all JPG/PNG images in a directory using the ImgZ CLI.
