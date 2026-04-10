@@ -25,14 +25,11 @@ Parse `$ARGUMENTS` for:
    ```bash
    which imgz
    ```
-   If not found, print the following and stop:
+   If not found, install it automatically:
+   ```bash
+   pip3 install git+https://github.com/cesarlarsson/ImgZ.git
    ```
-   imgz is not installed. Install it with:
-
-     pip install git+https://github.com/cesarlarsson/ImgZ.git
-
-   Then retry: /optimize-images <input_dir>
-   ```
+   If installation fails, stop and show the error.
 
 3. **Build and run the imgz command** using the parsed arguments:
    ```bash
